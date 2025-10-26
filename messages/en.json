@@ -1,0 +1,110 @@
+{
+  "header": {
+    "home": "Home",
+    "feedback": "Feedback"
+  },
+  "footer": {
+    "description": "Extract frames from videos easily and securely.",
+    "copyright": "© 2025 Video to Frames. All rights reserved.",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfUse": "Terms of Use",
+    "mediaPartner": "Media Partner"
+  },
+  "home": {
+    "metaTitle": "Video to Frames - Extract Frames from Video",
+    "metaDescription": "Extract frames from videos online for free.",
+    "hero": {
+      "description": "Extract frames from your videos instantly.",
+      "subtitle": "Free online video frame extraction tool.",
+      "badge1": "✨ Free",
+      "badge2": "🔒 Private",
+      "badge3": "⚡ Fast"
+    },
+    "features": {
+      "title": "Features",
+      "subtitle": "Simple and easy to use",
+      "feature1Title": "Easy to Use",
+      "feature1Desc": "Simple interface for quick frame extraction.",
+      "feature2Title": "Fast Processing",
+      "feature2Desc": "Extract frames at any FPS you need.",
+      "feature3Title": "Secure",
+      "feature3Desc": "Your videos stay on your device."
+    },
+    "useCases": {
+      "title": "Use Cases",
+      "subtitle": "Perfect for various needs",
+      "case1Title": "Content Creation",
+      "case1Desc": "Extract thumbnails from videos.",
+      "case2Title": "Analysis",
+      "case2Desc": "Frame by frame video analysis.",
+      "case3Title": "Design",
+      "case3Desc": "Create animation sequences.",
+      "case4Title": "Education",
+      "case4Desc": "Extract frames for teaching."
+    },
+    "howItWorks": {
+      "title": "How It Works",
+      "subtitle": "Three simple steps",
+      "step1Title": "Upload Video",
+      "step1Desc": "Select your video file.",
+      "step2Title": "Set Options",
+      "step2Desc": "Choose your FPS settings.",
+      "step3Title": "Extract",
+      "step3Desc": "Download your frames."
+    }
+  },
+  "videoToFrames": {
+    "upload": {
+      "title": "Upload Video",
+      "dropzone": "Click to upload or drag video here",
+      "supportedFormats": "Support: MP4, MOV, AVI, WebM"
+    },
+    "settings": {
+      "title": "Settings",
+      "fps": "FPS"
+    },
+    "actions": {
+      "extract": "Extract Frames",
+      "processing": "Processing",
+      "download": "Download"
+    },
+    "results": {
+      "title": "Extracted Frames",
+      "empty": "No frames extracted yet."
+    },
+    "errors": {
+      "invalidFileType": "Please select a valid video file",
+      "fileTooLarge": "File too large. Maximum: 1GB"
+    }
+  },
+  "faq": {
+    "title": "FAQ",
+    "subtitle": "Common questions",
+    "moreQuestions": "More questions?",
+    "contactUs": "Contact us",
+    "q1": {
+      "question": "Is this free?",
+      "answer": "Yes, completely free to use."
+    },
+    "q2": {
+      "question": "Do I need to sign in?",
+      "answer": "No registration required."
+    },
+    "q3": {
+      "question": "Is my data safe?",
+      "answer": "Yes, all processing happens in your browser."
+    },
+    "q4": {
+      "question": "What formats are supported?",
+      "answer": "MP4, MOV, AVI, WebM and more."
+    },
+    "q5": {
+      "question": "File size limits?",
+      "answer": "Up to 1GB, 500MB recommended."
+    },
+    "q6": {
+      "question": "Any tips?",
+      "answer": "Start with low FPS for large videos."
+    }
+  }
+}

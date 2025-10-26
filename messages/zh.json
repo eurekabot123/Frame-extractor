@@ -1,0 +1,110 @@
+{
+  "header": {
+    "home": "首页",
+    "feedback": "反馈"
+  },
+  "footer": {
+    "description": "轻松安全地从视频中提取帧。",
+    "copyright": "© 2025 Video to Frames. 保留所有权利。",
+    "privacyPolicy": "隐私政策",
+    "termsOfUse": "使用条款",
+    "mediaPartner": "媒体合作伙伴"
+  },
+  "home": {
+    "metaTitle": "Video to Frames - 在线从视频中提取帧",
+    "metaDescription": "免费在线从视频提取帧。",
+    "hero": {
+      "description": "即时从视频中提取帧。",
+      "subtitle": "免费在线视频帧提取工具。",
+      "badge1": "✨ 免费",
+      "badge2": "🔒 隐私",
+      "badge3": "⚡ 快速"
+    },
+    "features": {
+      "title": "功能特点",
+      "subtitle": "简单易用",
+      "feature1Title": "易于使用",
+      "feature1Desc": "简单的界面，快速提取帧。",
+      "feature2Title": "快速处理",
+      "feature2Desc": "以任何FPS提取帧。",
+      "feature3Title": "安全",
+      "feature3Desc": "您的视频保留在设备上。"
+    },
+    "useCases": {
+      "title": "使用场景",
+      "subtitle": "适用于各种需求",
+      "case1Title": "内容创作",
+      "case1Desc": "从视频提取缩略图。",
+      "case2Title": "分析",
+      "case2Desc": "逐帧视频分析。",
+      "case3Title": "设计",
+      "case3Desc": "创建动画序列。",
+      "case4Title": "教育",
+      "case4Desc": "提取帧用于教学。"
+    },
+    "howItWorks": {
+      "title": "使用步骤",
+      "subtitle": "三个简单步骤",
+      "step1Title": "上传视频",
+      "step1Desc": "选择您的视频文件。",
+      "step2Title": "设置选项",
+      "step2Desc": "选择FPS设置。",
+      "step3Title": "提取",
+      "step3Desc": "下载您的帧。"
+    }
+  },
+  "videoToFrames": {
+    "upload": {
+      "title": "上传视频",
+      "dropzone": "点击上传或拖放视频",
+      "supportedFormats": "支持：MP4、MOV、AVI、WebM"
+    },
+    "settings": {
+      "title": "设置",
+      "fps": "FPS"
+    },
+    "actions": {
+      "extract": "提取帧",
+      "processing": "处理中",
+      "download": "下载"
+    },
+    "results": {
+      "title": "已提取的帧",
+      "empty": "尚未提取任何帧。"
+    },
+    "errors": {
+      "invalidFileType": "请选择有效的视频文件",
+      "fileTooLarge": "文件过大。最大：1GB"
+    }
+  },
+  "faq": {
+    "title": "常见问题",
+    "subtitle": "常见问题解答",
+    "moreQuestions": "还有问题？",
+    "contactUs": "联系我们",
+    "q1": {
+      "question": "这是免费的吗？",
+      "answer": "是的，完全免费使用。"
+    },
+    "q2": {
+      "question": "需要登录吗？",
+      "answer": "不需要注册。"
+    },
+    "q3": {
+      "question": "我的数据安全吗？",
+      "answer": "是的，所有处理都在浏览器中进行。"
+    },
+    "q4": {
+      "question": "支持哪些格式？",
+      "answer": "MP4、MOV、AVI、WebM等。"
+    },
+    "q5": {
+      "question": "文件大小限制？",
+      "answer": "最大1GB，推荐500MB以下。"
+    },
+    "q6": {
+      "question": "有什么建议？",
+      "answer": "大视频从低FPS开始。"
+    }
+  }
+}
